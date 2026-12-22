@@ -1,0 +1,42 @@
+# Student Performance Dataset Analysis
+
+## Project Description
+This project analyzes the Student Performance dataset using Python, Pandas, and NumPy.
+
+## Dataset
+The dataset contains student information and academic grades.
+- Number of rows: 395
+- Number of columns: 33
+- Dataset file: student-mat.csv
+
+## Pandas Analysis
+- Displayed the first five rows.
+- Checked dataset shape and data types.
+- Checked missing values and used dropna().
+- Selected data using loc and iloc.
+- Filtered students with final grades greater than or equal to 15.
+- Created a calculated column called Average_Grade.
+- Sorted students by average grade.
+- Grouped students by school and calculated average grades and student counts.
+
+## NumPy Analysis
+- Converted the G3 column into a NumPy array.
+- Calculated mean, standard deviation, maximum, and argmax.
+- Normalized grades using Z-score.
+- Classified students as Pass or Fail using np.where().
+
+## Findings
+1. The dataset contains 395 students and 33 columns.
+2. No missing values were found.
+3. 73 students achieved a final grade of 15 or higher.
+4. The average final grade is approximately 10.42.
+5. 265 students passed and 130 students failed using 10 as the passing threshold.
+
+## Standard Deviation Comparison
+Pandas and NumPy produced slightly different standard deviation values because Pandas uses ddof=1 by default, while NumPy uses ddof=0.
+
+## Tools Used
+- Python
+- Pandas
+- NumPy
+- Git and GitHub
