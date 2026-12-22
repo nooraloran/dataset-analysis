@@ -49,3 +49,5 @@ Data analysis completed successfully.
 - Total Records: 395 students
 - Total Features: 33
 - Missing Values: 0
+## Analysis Summary
+The analysis explored student grades, school performance, and grade distributions using Pandas and NumPy.
