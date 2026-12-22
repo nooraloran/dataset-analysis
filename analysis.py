@@ -87,3 +87,4 @@ print("\nStandard Deviation Comparison:")
 print("Pandas std:", df["G3"].std())
 print("NumPy std:", np.std(grades))
 # Project analysis completed successfully
+# NumPy analysis branch work
