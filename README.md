@@ -42,3 +42,10 @@ Pandas and NumPy produced slightly different standard deviation values because P
 - Git and GitHub
 ## Project Status
 Data analysis completed successfully.
+
+## Dataset Information
+- Dataset: Student Performance (Math)
+- Source: UCI Machine Learning Repository
+- Total Records: 395 students
+- Total Features: 33
+- Missing Values: 0
