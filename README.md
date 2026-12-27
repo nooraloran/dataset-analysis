@@ -56,3 +56,4 @@ The analysis explored student grades, school performance, and grade distribution
 The summary table in `results/summary.csv` shows the mean and maximum final grades grouped by students' gender.
 
 A new column called `G3_Zscore` was added using NumPy to normalize the final grades. The first five Z-score values are printed to verify the calculation.
+Temporary staged change
