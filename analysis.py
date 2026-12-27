@@ -54,6 +54,22 @@ school_analysis = df.groupby("school").agg(
 
 print("\nSchool Analysis:")
 print(school_analysis)
+
+# Summary Analysis
+summary = df.groupby("sex")["G3"].agg(
+    Mean_Grade="mean",
+    Maximum_Grade="max"
+)
+
+print("\nSummary by Sex:")
+print(summary)
+
+# Save summary
+import os
+os.makedirs("results", exist_ok=True)
+summary.to_csv("results/summary.csv")
+
+print("\nSummary saved successfully!")
 # NumPy Analysis
 grades = df["G3"].to_numpy()
 
