@@ -51,3 +51,8 @@ Data analysis completed successfully.
 - Missing Values: 0
 ## Analysis Summary
 The analysis explored student grades, school performance, and grade distributions using Pandas and NumPy.
+## Results
+
+The summary table in `results/summary.csv` shows the mean and maximum final grades grouped by students' gender.
+
+A new column called `G3_Zscore` was added using NumPy to normalize the final grades. The first five Z-score values are printed to verify the calculation.
