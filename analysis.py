@@ -83,6 +83,13 @@ print("Standard Deviation:", np.std(grades))
 print("Maximum Grade:", np.max(grades))
 print("Index of Maximum Grade:", np.argmax(grades))
 # Normalize grades using Z-score
+x = df["G3"].to_numpy()
+df["G3_Zscore"] = (x - x.mean()) / x.std()
+
+
+
+print("\nFirst 5 Z-scores:")
+print(df["G3_Zscore"].head())
 normalized_grades = (grades - np.mean(grades)) / np.std(grades)
 
 print("\nNormalized Grades:")
