@@ -58,3 +58,22 @@ The analysis explored student grades, school performance, and grade distribution
 The summary table in `results/summary.csv` shows the mean and maximum final grades grouped by students' gender.
 
 A new column called `G3_Zscore` was added using NumPy to normalize the final grades. The first five Z-score values are printed to verify the calculation.
+## How to Run
+
+1. Make sure Python and the required libraries (Pandas and NumPy) are installed.
+2. Clone or download this repository.
+3. Run the analysis using:
+
+```bash
+python analysis.py
+```
+
+The results will be saved in `results/summary.csv`.
+
+## Limitations
+
+- The analysis uses only the provided student dataset.
+- The results describe the available data and may not represent all students.
+- The analysis shows statistical relationships and does not establish causation.
+- The dataset represents student performance in mathematics only.
+Final project documentation update.
